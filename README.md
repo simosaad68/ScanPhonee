@@ -1,0 +1,2 @@
+# ScanPhonee
+Phone diagnostics app.
